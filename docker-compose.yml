@@ -7,3 +7,14 @@ services:
       POSTGRES_DB: postgres
     ports:
       - "5442:5432"
+
+
+
+
+
+# docker run --name langgraph-postgres \
+#  -e POSTGRES_USER=postgres \
+#  -e POSTGRES_PASSWORD=postgres \
+#  -e POSTGRES_DB=pastgres \
+#  -e 5442:5432 \
+#  -d postgres:16
